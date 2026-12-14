@@ -5,7 +5,7 @@
 </div>
 
 ::: {.cv-synced}
-Last synced 7 December 2026.
+Last synced 14 December 2026.
 :::
 
 ## Education
